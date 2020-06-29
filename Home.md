@@ -1,2 +1,3 @@
-# DB Schema
-MERCHANTS :![Merchants table](https://ibb.co/C588z8w) 
+Deal app application connect customers with local vendors and enable them to engage with each other. It allows customers to search, buy and save on products(deals) from local vendors. 
+
+This app helps customer to find the best deals on different products nearby them or on a given location along with date. Since deals can expire hence storing searched deals is not supported however user can see history of active/inactive deals they have purchased.
